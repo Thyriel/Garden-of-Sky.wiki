@@ -31,6 +31,7 @@ Once you reached the nether you will have a lot more things on your todo list:
 
 * Twilight Forest needs a Niobium ingot to be thrown into the pool for the portal to work !
 * Galacticraft Planets only spawn their special ore but not the default ores like copper, tin, alu, etc.
+* Oil for galacticraft fuel can be made with creosote oil in Thermal Evaporation Tower (Mekanism multiblock). Creosote Oil comes from charcoal pits. (see https://minecraft.curseforge.com/projects/charcoal-pit )
 * Multiplayer: Players can be revived ! => https://minecraft.curseforge.com/projects/playerrevive?gameCategorySlug=mc-mods&projectID=266890
 * Not every quark feature has been enabled (hit the small "q" button in main menu to see what features have been disabled)
 * Currently there is no map mod installed. I haven't decided yet which to use
