@@ -12,7 +12,7 @@ Differences:
 - You can make bigger amounts of charcoal with a charcoal pit multiblock structure once you have your first iron (flint&steel to fire it). Craft "Log Pile" as you like, surround with fire resistant blocks (e.g. cobblestone), fire one up and quickly close it. Each charcoal pit takes half a minecraft day to complete.  
 More Info => https://minecraft.curseforge.com/projects/charcoal-pit
 - Gravel & Sand can be made with a Pure Daisy (this can be used to multiply your dirt blocks over coarse dirt)
-- Mobs do not spawn naturally ! You will need to build Summoners from Soulus mod. To get fossils look at the mana pool recipes for the fossil type you need. (TIPP: Start with a mob from glowing fossils = ender chunks to be able to upgrade speed of the summoners. Creeper recommended)
+- Mobs do not spawn naturally ! You will need to build Summoners from Soulus mod. To get fossils look at the mana pool recipes for the fossil type you need. (TIPP: Start with a mob from glowing fossils = ender chunks to be able to upgrade speed of the summoners as soon as possible)
 More Info => https://github.com/Yuudaari/soulus#sledgehammer-
 
 ## Nether
