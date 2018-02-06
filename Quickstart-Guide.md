@@ -39,4 +39,5 @@ There's various mods for your storage and item transportation needs available:
 * Multiplayer: Players can be revived ! => https://minecraft.curseforge.com/projects/playerrevive?gameCategorySlug=mc-mods&projectID=266890
 * Not every quark feature has been enabled (hit the small "q" button in main menu to see what features have been disabled)
 * Currently there is no map mod installed. I haven't decided yet which to use
+* As usual in sky/void worlds: Water / Lava flowing into the void causes lag ! Light shining from the bottom void through your constructions cause a lot of lag when that light gets obstructed (so don't have gaps under automatic ore/stone farms or hoppers as lower level somewhere)
 
