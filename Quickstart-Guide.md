@@ -24,7 +24,8 @@ Once you reached the nether you will have a lot more things on your todo list:
 - To craft a Mekanism generator you will first need to convert mana to RF with a fluxfield to power your first machines.
 
 
-## There's various mods for your storage and item transportation needs available:
+## Storage, Item Transportation, Cables
+There's various mods for your storage and item transportation needs available:
 - Anima Mundi (Item transportation) => https://imgur.com/a/13Xfq
 - XNet (highly efficient lag friendly cables/conduits) => https://www.youtube.com/watch?v=ksaJgiipaOg
 - Storage Drawers, Iron chests
