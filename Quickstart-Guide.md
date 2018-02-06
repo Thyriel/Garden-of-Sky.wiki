@@ -25,10 +25,10 @@ Once you reached the nether you will have a lot more things on your todo list:
 
 ## Other tips
 * There's various mods for your storage and item transportation needs available:
-- Anima Mundi (Item transportation) => https://imgur.com/a/13Xfq
-- XNet (highly efficient lag friendly cables/conduits) => https://www.youtube.com/watch?v=ksaJgiipaOg
-- Storage Drawers, Iron chests
-- Refined Storage (ME system) => https://refinedstorage.raoulvdberge.com/
+Anima Mundi (Item transportation) => https://imgur.com/a/13Xfq
+XNet (highly efficient lag friendly cables/conduits) => https://www.youtube.com/watch?v=ksaJgiipaOg
+Storage Drawers, Iron chests
+Refined Storage (ME system) => https://refinedstorage.raoulvdberge.com/
 
 * A Hopper combined with a Bonsai pot makes an excellent automated tree farm
 * Twilight Forest needs a Niobium ingot to be thrown into the pool for the portal to work !
