@@ -30,6 +30,7 @@ Once you reached the nether you will have a lot more things on your todo list:
 - Storage Drawers, Iron chests
 - Refined Storage (ME system) => https://refinedstorage.raoulvdberge.com/
 
+* A Hopper combined with a Bonsai pot makes an excellent automated tree farm
 * Twilight Forest needs a Niobium ingot to be thrown into the pool for the portal to work !
 * Galacticraft Planets only spawn their special ore but not the default ores like copper, tin, alu, etc.
 * Oil for galacticraft fuel can be made with creosote oil in Thermal Evaporation Tower (Mekanism multiblock). Creosote Oil comes from charcoal pits. (see https://minecraft.curseforge.com/projects/charcoal-pit )
