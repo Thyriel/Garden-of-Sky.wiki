@@ -34,6 +34,7 @@ There's various mods for your storage and item transportation needs available:
 ## Other tips
 * A Hopper combined with a Bonsai pot makes an excellent automated tree farm
 * Twilight Forest needs a Niobium ingot to be thrown into the pool for the portal to work !
+* A well automated mana production, an Orchid-smoothstone-ore-generator and a semiautomatic soulus-mobfarm are your key to success ;)
 * Galacticraft Planets only spawn their special ore but not the default ores like copper, tin, alu, etc.
 * Oil for galacticraft fuel can be made with creosote oil in Thermal Evaporation Tower (Mekanism multiblock). Creosote Oil comes from charcoal pits. (see https://minecraft.curseforge.com/projects/charcoal-pit )
 * Multiplayer: Players can be revived ! => https://minecraft.curseforge.com/projects/playerrevive?gameCategorySlug=mc-mods&projectID=266890
