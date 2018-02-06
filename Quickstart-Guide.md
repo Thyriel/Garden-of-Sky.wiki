@@ -6,7 +6,7 @@ Roughly follow the Garden of Glass Walkthrough:
 https://ftbwiki.org/Garden_of_Glass#Walkthrough
 
 Differences:
-- Once you have harvested your first tree (=have a crafting table) you can craft a Bonsai Pot (JEI @Bonsai) to quickly grow more tress
+- Once you have harvested your first tree (=have a crafting table) you can craft a Bonsai Pot (JEI @Bonsai) to quickly grow more trees
 - Bonsai Oak Trees have a small chance to drop bonemeal and bark (used later to make books for Soulus mod)
 - Mana Age: Daybloom / Nightshade have recently been removed from Botania. You need to use Endoflame and make charcoal.
 - You can make bigger amounts of charcoal with a charcoal pit multiblock structure once you have your first iron (flint&steel to fire it). Craft "Log Pile" as you like, surround with fire resistant blocks (e.g. cobblestone), fire one up and quickly close it. Each charcoal pit takes half a minecraft day to complete.  
