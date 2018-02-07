@@ -3,6 +3,7 @@ Worldtype:
 "Garden of Glass" if you want to live in a void world !
 "Void?world" to live in an acid ocean world (default worldtype)
   => acid ocean is recommended as you will have no typical void-lag issues
+     but be aware that water flowing into the ocean causes a lot of lag so avoid that
 
 Starting TIP: **Rain is toxic** (wither effect) 
 Avoid rain at all costs until you can protect yourself from rain (Antidote potion for temporary protection / Antidote ring for permanent protection).
