@@ -4,7 +4,8 @@ Worldtype:
 "Void?world" to live in an acid ocean world (default worldtype)
   => acid ocean is recommended as you will have no typical void-lag issues
 
-Starting TIP: **Rain is toxic** (wither effect) > Avoid rain at all costs until you can protect yourself from rain (Antidote potion for temporary protection / Antidote ring for permanent protection).
+Starting TIP: **Rain is toxic** (wither effect) 
+Avoid rain at all costs until you can protect yourself from rain (Antidote potion for temporary protection / Antidote ring for permanent protection).
 
 _If you absolutely don't want that: delete toxicrain & potionfingers in mod folder, as well as "/scripts/potionfingers" folder_
 
