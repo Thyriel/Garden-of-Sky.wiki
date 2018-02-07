@@ -1,5 +1,11 @@
 ## Starting
-Worldtype: "Garden of Glass" must be choosen to start a new world !
+Worldtype: 
+"Garden of Glass" if you want to live in a void world !
+"Void?world" to live in an acid ocean world (default worldtype)
+  => acid ocean is recommended as you will have no typical void-lag issues
+
+Starting TIP: Rain is toxic (wither effect) > Avoid rain at all costs until you can protect yourself from rain (Antidote potion for temporary protection / Antidote ring for permanent protection).
+_If you absolutely don't want that: delete toxicrain & potionfingers in mod folder, as well as "/scripts/potionfingers" folder_
 
 ## Early progression
 Roughly follow the Garden of Glass Walkthrough:
