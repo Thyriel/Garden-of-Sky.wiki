@@ -28,9 +28,11 @@ More Info => https://github.com/Yuudaari/soulus#sledgehammer-
 Once you reached the nether you will have a lot more things on your todo list:
 - Soulus mod has a pretty unique multiblock crafting table called the composer. There are some recipes (like Niobium ingot) that can only be crafted with this multiblock. But you need mobs and/or animals close to it so does work at all.
 - The Soul Totem (multiblock again) acts as a player and a chunkloader. With the current configuration in the modpack it's running with one Soul Catalyst (128 Essences) for a full minecraft day (20 minutes). With max upgrades this extends to a little bit over 6 real hours. So basically you can also use it as a chunkloader (9 chunks) for your mobfarms, machines, whatever up to 6 hours after you logged off. Additionally you can switch it off with a redstone signal while you're online.
-- Ores for mods (Copper, Tin, etc.) can only be generated in the Nether with an Orechid Ignem flower.
+- Ores for mods (Copper, Tin, Ardite, Cobalt etc.) can only be generated in the Nether with an Orechid Ignem flower.
 - To start with Mekanism, Galacticraft or other technical mods (except Xnet) you need nether access and the composer (as well as an Elven trade)
 - To craft a Mekanism generator you will first need to convert mana to RF with a fluxfield to power your first machines.
+- Higher tier Mekanism ore processing requires resources from other planets
+- With access to the nether you will be able to require the materials needed to build a TiC smeltery
 
 
 ## Storage, Item Transportation, Cables
