@@ -33,8 +33,6 @@ Once you reached the nether you will have a lot more things on your todo list:
 - To craft a Mekanism generator you will first need to convert mana to RF with a fluxfield to power your first machines.
 - Higher tier Mekanism ore processing requires resources from other planets
 - With access to the nether you will be able to require the materials needed to build a TiC smeltery
-- TIP: Compass in the nether (and some other dimensions) points to the portal you first entered it
-- HINT: Returning to the overworld with a rocket may have catastrophic consequences if you don't plan wisely where you start the rocket ;)
 
 
 ## Storage, Item Transportation, Cables
@@ -53,5 +51,7 @@ There's various mods for your storage and item transportation needs available:
 * Multiplayer: Players can be revived ! => https://minecraft.curseforge.com/projects/playerrevive?gameCategorySlug=mc-mods&projectID=266890
 * Not every quark feature has been enabled (hit the small "q" button in main menu to see what features have been disabled)
 * Currently there is no map mod installed. I haven't decided yet which to use
-* As usual in sky/void worlds: Water / Lava flowing into the void causes lag ! Light shining from the bottom void through your constructions cause a lot of lag when that light gets obstructed (so don't have gaps under automatic ore/stone farms or hoppers/pistons as lower level somewhere)
+* As usual in sky/void worlds: Water / Lava flowing into the void causes lag ! Light shining from the bottom void through your constructions cause a lot of lag when that light gets obstructed. So don't have gaps under automatic ore/stone farms or hoppers/pistons as lower level somewhere or play in acid ocean world.
+- Compass in the nether (and some other dimensions) points to the portal you first entered it (quark mod)
+- Returning to the overworld with a rocket may have catastrophic consequences if you don't plan wisely where you start the rocket ;)
 
