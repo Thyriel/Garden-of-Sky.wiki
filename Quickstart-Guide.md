@@ -33,6 +33,8 @@ Once you reached the nether you will have a lot more things on your todo list:
 - To craft a Mekanism generator you will first need to convert mana to RF with a fluxfield to power your first machines.
 - Higher tier Mekanism ore processing requires resources from other planets
 - With access to the nether you will be able to require the materials needed to build a TiC smeltery
+- TIP: Compass in the nether (and some other dimensions) points to the portal you first entered it
+- HINT: Returning to the overworld with a rocket may have catastrophic consequences if you don't plan wisely where you start the rocket ;)
 
 
 ## Storage, Item Transportation, Cables
