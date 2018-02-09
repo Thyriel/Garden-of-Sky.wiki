@@ -37,7 +37,7 @@ Once you reached the nether you will have a lot more things on your todo list:
 
 ## Storage, Item Transportation, Cables
 There's various mods for your storage and item transportation needs available:
-- Anima Mundi (Item transportation) => https://imgur.com/a/13Xfq
+- Hopper Ducts (early game item transportation / filtering)
 - XNet (highly efficient lag friendly cables/conduits) => https://www.youtube.com/watch?v=ksaJgiipaOg
 - Storage Drawers, Iron chests
 - Refined Storage (ME system) => https://refinedstorage.raoulvdberge.com/
